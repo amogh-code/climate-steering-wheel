@@ -93,7 +93,7 @@ export async function drive(alive = () => true) {
   if (!calm.matches) while (y < 2095 && on()) {
     await new Promise(requestAnimationFrame); const now = performance.now(), dt = Math.min(0.4, (now - last) / 1000); last = now; t += dt;
     const v = Math.min(5.4, 0.6 + t * 2.4); y += v * dt; scene.v.year = y; $('#sign small').textContent = Math.floor(y); number = scene.roadMid(y);
-    if (list.length && y > list[0][0] - 3) caption(list.shift()[1]);
+    if (on() && list.length && y > list[0][0] - 3) caption(list.shift()[1]);
   }
   if (on()) { caption(''); await arrive(); }
 }
