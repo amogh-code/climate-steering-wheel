@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Climate steering wheel</title>
+<meta name="description" content="Turn the wheel and bend the road to 2100. Ten climate policies, a published climate model running in your browser, and the Earth you arrive at.">
+<meta property="og:title" content="Climate steering wheel"><meta property="og:description" content="Turn the wheel. The road ahead is Earth's temperature."><meta property="og:image" content="https://amogh-code.github.io/climate-steering-wheel/shots/road.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14181b">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="https://amogh-code.github.io/signature.js" data-ink="light" defer></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body class="loading">
+<canvas id="view" data-busy aria-hidden="true"></canvas>
+<div id="pin" hidden><b></b><span></span></div>
+
+<div id="sign" class="green" data-solid><small>2100</small><strong>2.8°</strong><span>likely 2.4 to 3.2</span></div>
+<button id="mirror" aria-label="Rear-view mirror: 1850 to today, measured and modelled. Opens the check." data-solid><canvas></canvas></button>
+<nav id="menu">
+  <button id="lessons" data-touch><i class="plate">L</i><span>Lessons</span></button>
+  <button id="demo" data-touch><i class="play"></i><span>Demo</span></button>
+  <button id="limits" data-touch><i class="warn">!</i><span>Limits</span></button>
+</nav>
+
+<div id="ask"><h1>Turn the wheel.</h1><p>The road ahead is Earth’s temperature.</p></div>
+<div id="caption" role="status" hidden></div>
+<div id="lesson" hidden></div>
+
+<section id="dash" aria-label="Dashboard">
+  <svg class="brow" preserveAspectRatio="none" viewBox="0 0 100 100" aria-hidden="true"><path d="M0 34C14 22 27 17 36 13 42 4 58 4 64 13 73 17 86 22 100 34V100H0Z" fill="#14181b"/><path d="M0 34C14 22 27 17 36 13 42 4 58 4 64 13 73 17 86 22 100 34" fill="none" stroke="#4a5258" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+  <div class="base"></div>
+  <div id="auto"><div class="signs" role="group" aria-label="Autopilot: steer everything to a target"><button data-t="1.5" data-touch>1.5°</button><button data-t="2" data-touch>2°</button><button data-t="2.5" data-touch>2.5°</button></div><small>Autopilot</small>
+    <button id="start" data-touch>Start <b>2027</b></button></div>
+  <div id="wheel"></div>
+  <div id="dials"></div>
+  <button id="pedal" data-touch aria-label="Drive to 2100"><i></i><span>Drive</span></button>
+</section>
+
+<section id="arrival" hidden aria-label="Arrival in 2100"></section>
+<dialog id="sheet"></dialog>
+<p id="live" class="hush" aria-live="polite"></p>
+<div id="loading"><i></i><span>Waking 841 Earths</span></div>
+<noscript><p style="position:fixed;inset:20% 10%;color:#fff;font:600 20px sans-serif">This drive needs JavaScript.</p></noscript>
+</body>
+</html>

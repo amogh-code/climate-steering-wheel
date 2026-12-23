@@ -53,3 +53,7 @@ To publish a change, push to `main`.
 FaIR (Apache 2.0), fair-calibrate, CMIP7 ScenarioMIP and RCMIP emissions, Indicators of Global Climate Change 2025 (CC BY 4.0), CMIP6 models through Pangeo (CC BY 4.0), Our World in Data (CC BY 4.0), Global Carbon Budget, Natural Earth (public domain), Overpass typeface (SIL Open Font License).
 
 Code: MIT.
+
+## The start page
+
+`index.html` is the start page: what this is, how to use it, then Start. The project itself is `play.html` beside it. The start page is written by [`start/make.mjs`](https://github.com/amogh-code/amogh-code.github.io/tree/main/start) in the home page repo, so change it there. Links with a `?` or `#` skip straight to `play.html`.
