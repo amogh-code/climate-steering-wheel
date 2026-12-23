@@ -1,0 +1,1 @@
+{"name":"climate-steering-wheel","private":true,"type":"module","scripts":{"test":"node --test test/climate.test.mjs test/policy.test.mjs","test:browser":"node test/browser.mjs"},"devDependencies":{"playwright-core":"^1.50.0"}}

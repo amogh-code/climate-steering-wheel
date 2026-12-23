@@ -1,0 +1,59 @@
+{
+  "title": "Climate steering wheel",
+  "words": "Climate wheel",
+  "what": [
+    "Turn a steering wheel and bend the road to the year 2100. The road is Earth's temperature: right is hotter, left is cooler, and it gets wider where nobody knows exactly.",
+    "It is a place to learn how the climate answers to policy by driving it. Ten policies, a published climate model running 841 times on every turn, seven guess-first lessons and a planet at the end that you can spin and tap."
+  ],
+  "pictures": [
+    { "src": "shots/road.jpg", "say": "The road we are on" },
+    { "src": "shots/allout.jpg", "say": "Every policy at full" },
+    { "src": "shots/lesson.jpg", "say": "Guess first, then see" },
+    { "src": "shots/earth.jpg", "say": "Arriving in 2100" },
+    { "src": "shots/check.jpg", "say": "Checked against the IPCC" }
+  ],
+  "use": [
+    "Turn the wheel. Left cools, right undoes what exists today.",
+    "Tap an icon to steer one policy. Tap the small wheel at the top to steer all ten again.",
+    "Press Drive to travel to 2100. When you arrive, spin the Earth and tap a place to see how much warmer it gets.",
+    "Press L for the lessons. Guess, watch the road answer, then park at 2° to earn your licence.",
+    "Press the rear-view mirror to see the model checked against thermometers and the IPCC, live."
+  ],
+  "built": [
+    "Everything runs in your browser. The climate half is a rewrite of FaIR 2.2, a published climate model, in plain JavaScript. It takes about 25 milliseconds to run all 841 calibrated versions of Earth, so the road bends while you turn.",
+    "The policy half is my own small yearly model of power plants, cars, boilers, factories, farms and forests. Things wear out and get replaced, so nothing changes overnight.",
+    "The view is drawn directly with WebGL: the fields are coloured by temperature, the asphalt holds two thirds of the 841 outcomes, and the gravel nine tenths. Turbines, chimneys and trees by the road follow the energy mix of each year.",
+    "The hard part was trust. The rewrite was compared with the official Python code, year by year, and stays within 0.01 °C."
+  ],
+  "stack": [
+    { "name": "JavaScript modules", "why": "the whole thing, with no framework and no build step" },
+    { "name": "WebGL 2", "why": "draws the road, the fields, the roadside and the Earth" },
+    { "name": "Web Workers", "why": "run the climate without making the wheel stutter" },
+    { "name": "SVG", "why": "the steering wheel, the icons and the dashboard pictures" },
+    { "name": "Python", "why": "packed the public climate data once, before publishing" },
+    { "name": "GitHub Pages", "why": "hosts it, with no server behind it" }
+  ],
+  "research": [
+    { "text": "The equations of the climate half, and the code it was checked against.", "source": "FaIR 2.2, Leach et al. 2021 and Smith et al. 2024", "url": "https://github.com/OMS-NetZero/FAIR" },
+    { "text": "841 versions of Earth that fit the measured record. Their spread is the width of the road.", "source": "fair-calibrate 1.4.1", "url": "https://github.com/chrisroadmap/fair-calibrate" },
+    { "text": "The five futures the model is tested on, plus heat extremes and sea level.", "source": "IPCC AR6 Working Group I, Summary for Policymakers, 2021", "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/" },
+    { "text": "Today's policies lead to about 2.8 °C. The policy half was tuned with this in view.", "source": "UNEP Emissions Gap Report 2026", "url": "https://www.unep.org/emissions-gap-report-2026" },
+    { "text": "A second view of today's policies: 2.9 °C.", "source": "IEA World Energy Outlook 2026", "url": "https://www.iea.org/reports/world-energy-outlook-2026/the-outlook-for-energy-transitions" },
+    { "text": "Measured warming since 1850, the dots in the mirror.", "source": "Indicators of Global Climate Change 2025", "url": "https://github.com/ClimateIndicator/data" },
+    { "text": "How much faster each region warms than the world, averaged over 20 models.", "source": "CMIP6 archive, Pangeo cloud copy", "url": "https://pangeo-data.github.io/pangeo-cmip6-cloud/" },
+    { "text": "Where the world's electricity comes from today.", "source": "Our World in Data energy dataset", "url": "https://github.com/owid/energy-data" }
+  ],
+  "limits": [
+    "One world, with no countries, no costs and no tipping points.",
+    "The hottest IPCC scenarios come out up to 0.4 °C cooler than the IPCC's best estimate, though inside its range.",
+    "The policy half is a simple model tuned to published totals. It shows directions and rough sizes, not forecasts.",
+    "Its carbon price is about half as strong as in the En-ROADS simulator.",
+    "City numbers are yearly averages for a box 2 degrees wide, not for the city itself.",
+    "Not yet tested on a real phone or in Safari."
+  ],
+  "know": [
+    "CO₂ heat follows the total we have ever burned, not this year's smoke.",
+    "Closing coal warms the world a little before it cools it: its haze was shading us.",
+    "No single policy parks us at 2°. It takes several together."
+  ]
+}
